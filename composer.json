@@ -38,7 +38,7 @@
     "vlucas/phpdotenv": "5.8.1",
     "wp-plugin/advanced-sidebar-menu": "9.8.3",
     "wp-plugin/better-search-replace": "1.4.10",
-    "wp-plugin/classic-editor": "1.6.7",
+    "wp-plugin/classic-editor": "1.7.0",
     "wp-plugin/contact-form-7": "6.1.5",
     "wp-plugin/disable-gutenberg": "3.3.1",
     "wp-plugin/popup-maker": "1.22.0",

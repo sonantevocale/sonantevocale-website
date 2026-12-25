@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e7ae0527e64513f48263c604d767bff0",
+    "content-hash": "beaaf91740a59428eb6e5101ac08a051",
     "packages": [
         {
             "name": "beaver-builder/bb-plugin-pro",
@@ -196,8 +196,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-14T08:57:49+00:00",
-            "published-time": "2026-12-14T08:58:49+00:00"
+            "time": "2026-12-14T08:57:49+00:00"
         },
         {
             "name": "graham-campbell/result-type",
@@ -259,8 +258,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-08-24T09:06:52+00:00",
-            "published-time": "2026-08-24T09:07:57+00:00"
+            "time": "2026-08-24T09:06:52+00:00"
         },
         {
             "name": "ideabox/bbpowerpack",
@@ -363,8 +361,7 @@
                 "issues": "https://github.com/Koodimonni/Composer-Dropin-Installer/issues",
                 "source": "https://github.com/Koodimonni/Composer-Dropin-Installer/tree/1.4"
             },
-            "time": "2022-02-02T11:42:57+00:00",
-            "published-time": "2022-02-10T19:25:48+00:00"
+            "time": "2022-02-02T11:42:57+00:00"
         },
         {
             "name": "oscarotero/env",
@@ -419,8 +416,7 @@
                 "issues": "https://github.com/oscarotero/env/issues",
                 "source": "https://github.com/oscarotero/env/tree/v2.1.1"
             },
-            "time": "2024-12-03T01:02:28+00:00",
-            "published-time": "2024-12-03T01:03:40+00:00"
+            "time": "2024-12-03T01:02:28+00:00"
         },
         {
             "name": "phpoption/phpoption",
@@ -495,8 +491,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-08-24T00:54:40+00:00",
-            "published-time": "2026-08-24T01:09:05+00:00"
+            "time": "2026-08-24T00:54:40+00:00"
         },
         {
             "name": "roots/wordpress",
@@ -539,8 +534,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-03-22T13:26:54+00:00",
-            "published-time": "2026-12-08T15:33:11+00:00"
+            "time": "2026-03-22T13:26:54+00:00"
         },
         {
             "name": "roots/wordpress-core-installer",
@@ -607,8 +601,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-03-22T03:17:23+00:00",
-            "published-time": "2026-03-22T03:22:05+00:00"
+            "time": "2026-03-22T03:17:23+00:00"
         },
         {
             "name": "roots/wordpress-no-content",
@@ -679,8 +672,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-08T15:32:29+00:00",
-            "published-time": "2026-12-08T15:32:36+00:00"
+            "time": "2026-12-08T15:32:29+00:00"
         },
         {
             "name": "roots/wp-config",
@@ -726,8 +718,7 @@
                 "issues": "https://github.com/roots/wp-config/issues",
                 "source": "https://github.com/roots/wp-config/tree/master"
             },
-            "time": "2018-08-10T14:18:38+00:00",
-            "published-time": "2018-08-11T03:40:51+00:00"
+            "time": "2018-08-10T14:18:38+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -810,8 +801,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-04-10T16:19:22+00:00",
-            "published-time": "2026-04-26T14:44:50+00:00"
+            "time": "2026-04-10T16:19:22+00:00"
         },
         {
             "name": "symfony/polyfill-mbstring",
@@ -896,8 +886,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-05T12:29:41+00:00",
-            "published-time": "2026-12-05T15:40:28+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -981,8 +970,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T15:50:05+00:00",
-            "published-time": "2026-09-30T10:23:35+00:00"
+            "time": "2026-09-25T15:50:05+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
@@ -1066,8 +1054,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-23T00:53:11+00:00",
-            "published-time": "2026-11-23T00:53:39+00:00"
+            "time": "2026-11-23T00:53:11+00:00"
         },
         {
             "name": "wp-plugin/advanced-sidebar-menu",
@@ -1098,8 +1085,7 @@
                 "issues": "https://wordpress.org/support/plugin/advanced-sidebar-menu",
                 "source": "https://plugins.svn.wordpress.org/advanced-sidebar-menu"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-09-29T13:03:58+00:00"
         },
         {
             "name": "wp-plugin/better-search-replace",
@@ -1130,8 +1116,7 @@
                 "issues": "https://wordpress.org/support/plugin/better-search-replace",
                 "source": "https://plugins.svn.wordpress.org/better-search-replace"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-09-29T13:03:58+00:00"
         },
         {
             "name": "wp-plugin/classic-editor",
@@ -1162,20 +1147,19 @@
                 "issues": "https://wordpress.org/support/plugin/classic-editor",
                 "source": "https://plugins.svn.wordpress.org/classic-editor"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-09-29T13:03:58+00:00"
         },
         {
             "name": "wp-plugin/contact-form-7",
-            "version": "6.1.5",
+            "version": "6.2.6",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/contact-form-7/",
-                "reference": "tags/6.1.5"
+                "reference": "tags/6.2.6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/contact-form-7.6.1.5.zip"
+                "url": "https://downloads.wordpress.org/plugin/contact-form-7.6.2.6.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1194,8 +1178,7 @@
                 "issues": "https://wordpress.org/support/plugin/contact-form-7",
                 "source": "https://plugins.svn.wordpress.org/contact-form-7"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-11-23T02:31:55+00:00"
         },
         {
             "name": "wp-plugin/disable-gutenberg",
@@ -1226,8 +1209,7 @@
                 "issues": "https://wordpress.org/support/plugin/disable-gutenberg",
                 "source": "https://plugins.svn.wordpress.org/disable-gutenberg"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-09-29T13:03:58+00:00"
         },
         {
             "name": "wp-plugin/popup-maker",
@@ -1258,8 +1240,7 @@
                 "issues": "https://wordpress.org/support/plugin/popup-maker",
                 "source": "https://plugins.svn.wordpress.org/popup-maker"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-09-29T13:03:58+00:00"
         },
         {
             "name": "wp-plugin/wp-seopress",
@@ -1290,8 +1271,7 @@
                 "issues": "https://wordpress.org/support/plugin/wp-seopress",
                 "source": "https://plugins.svn.wordpress.org/wp-seopress"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-09-29T13:03:58+00:00"
         }
     ],
     "packages-dev": [],
@@ -1304,5 +1284,5 @@
         "php": "8.5.*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }

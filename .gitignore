@@ -1,0 +1,27 @@
+# Installed by Composer
+/vendor
+/public_html/core
+/public_html/plugins/*
+/public_html/themes/*
+!/public_html/themes/bb-theme-child
+/public_html/languages/*
+!/public_html/languages/plugins
+/public_html/languages/plugins/classic-editor-*
+
+# Created by WordPress
+/public_html/uploads
+/public_html/upgrade
+/public_html/upgrade-temp-backup
+/public_html/cache
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+auth.json
+wp-cli.local.yml
+
+# Backups from the production website
+*.zip
+*.sql

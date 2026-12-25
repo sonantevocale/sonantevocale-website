@@ -1,0 +1,41 @@
+version: 2
+
+registries:
+  composer-mirror:
+    type: composer-repository
+    url: https://composer.sonantevocale.nl
+    username: ci
+    password: ${{ secrets.COMPOSER_MIRROR_PASSWORD }}
+
+updates:
+  - package-ecosystem: "composer"
+    directory: "/"
+    registries:
+      - composer-mirror
+    schedule:
+      interval: "daily"
+    allow:
+      - dependency-type: "all"
+    commit-message:
+      prefix: "Composer"
+      include: "scope"
+    versioning-strategy: increase
+    groups:
+      wordpress:
+        patterns:
+          - "roots/wordpress"
+          - "koodimonni-language/core-nl_nl"
+      beaver-builder:
+        patterns:
+          - "beaver-builder/*"
+      symfony-polyfill:
+        patterns:
+          - "symfony/polyfill*"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    commit-message:
+      prefix: "Github-actions"
+      include: "scope"

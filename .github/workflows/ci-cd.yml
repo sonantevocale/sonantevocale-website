@@ -1,0 +1,117 @@
+name: CI/CD
+run-name: CI/CD ${{ github.base_ref || github.ref_name }}
+
+# Acceptance:  run this workflow by hand, or add the label "deploy_acceptance" to a pull request.
+# Production:  push to main, but only when the repository variable PRODUCTION_DEPLOY_ENABLED is "true".
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    types:
+      - opened
+      - synchronize
+      - reopened
+      - labeled
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A push deploys to production, everything else to acceptance.
+env:
+  ENVIRONMENT: &environment ${{ github.event_name == 'push' && 'production' || 'acceptance' }}
+  URL: ${{ github.event_name == 'push' && 'https://www.sonantevocale.nl' || 'https://acceptatie.sonantevocale.nl' }}
+  WEBROOT: ${{ github.event_name == 'push' && '~/domains/sonantevocale.nl' || '~/domains/acceptatie.sonantevocale.nl' }}
+  PRODUCTION_WEBROOT: '~/domains/sonantevocale.nl'
+  COMPOSER_AUTH: '{"http-basic":{"composer.sonantevocale.nl":{"username":"ci","password":${{ toJSON(secrets.COMPOSER_MIRROR_PASSWORD) }}}}}'
+
+jobs:
+  continuous-integration:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Setup PHP with composer
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          tools: composer:2.11.4
+
+      - name: Check out repository code
+        uses: actions/checkout@v7
+
+      - name: Check own code
+        run: |
+          find config public_html -name '*.php' -print0 | xargs -0 -n1 php -l
+          bash -n bin/copy-production-to-acceptance.sh
+
+      - name: Build
+        run: composer install --no-interaction --no-dev
+
+  continuous-deployment:
+    needs: continuous-integration
+    runs-on: ubuntu-latest
+    if: >-
+      github.event_name == 'workflow_dispatch'
+      || (github.event_name == 'pull_request' && contains(github.event.pull_request.labels.*.name, 'deploy_acceptance'))
+      || (github.event_name == 'push' && vars.PRODUCTION_DEPLOY_ENABLED == 'true')
+    environment:
+      name: *environment
+      url: ${{ env.URL }}
+    concurrency:
+      group: *environment
+    steps:
+      - name: Setup PHP with composer
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          tools: composer:2.11.4
+
+      - name: Check out repository code
+        uses: actions/checkout@v7
+
+      - name: Build
+        run: composer install --no-interaction --no-dev
+
+      - name: Checkout secrets
+        uses: actions/checkout@v7
+        with:
+          repository: sonantevocale/sonantevocale-website-secrets
+          ssh-key: ${{ secrets.READ_SECRETS_REPO_KEY }}
+          path: './secrets'
+
+      - name: Deploy secrets
+        run: |
+          mkdir -p ~/.ssh
+          rsync -r ./secrets/.ssh/ ~/.ssh
+          chmod 700 ~/.ssh
+          chmod 400 ~/.ssh/*.key
+          install -m 600 "secrets/$ENVIRONMENT/.env" ./.env
+
+      - name: Refuse to overwrite a website that is not Bedrock
+        run: |
+          # The deployment deletes files that are not in this repository.
+          ssh hostingprovider "test ! -e $WEBROOT/public_html/wp-content" \
+            || { echo "::error::$WEBROOT/public_html still contains wp-content, so it is not a Bedrock website. Set it aside first."; exit 1; }
+
+      - name: Deploy on hosting provider
+        run: |
+          rsync --recursive --checksum --perms --delete --force --compress --human-readable --verbose \
+          --exclude='/public_html/.well-known/' \
+          --exclude='/public_html/cache/' \
+          --exclude='/public_html/upgrade/' \
+          --exclude='/public_html/uploads/' \
+          --include='/config/' \
+          --include='/public_html/' \
+          --include='/vendor/' \
+          --include='/.env' \
+          --include='/wp-cli.yml' \
+          --exclude='/*' \
+          ./ "hostingprovider:$WEBROOT"
+
+      - name: Copy production database and uploads to acceptance
+        if: env.ENVIRONMENT == 'acceptance'
+        run: |
+          rsync --checksum --perms --chmod=F600 ./secrets/.my.cnf hostingprovider:~/
+          ssh hostingprovider "bash -s -- $PRODUCTION_WEBROOT $WEBROOT" < bin/copy-production-to-acceptance.sh

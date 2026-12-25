@@ -1,0 +1,49 @@
+# The website of Sonante Vocale
+
+Sources of <https://www.sonantevocale.nl>. It is a modified version of [roots/bedrock](https://github.com/roots/bedrock): WordPress, plugins and themes are installed by Composer, and only our own code is in this repository.
+
+| Path | Contents |
+|---|---|
+| `composer.json` | Versions of WordPress, plugins and themes |
+| `config/` | WordPress configuration; settings per environment come from `.env` |
+| `public_html/` | Document root |
+| `public_html/core/` | WordPress (Composer) |
+| `public_html/plugins/`, `public_html/themes/` | Plugins and themes (Composer), except our own `bb-theme-child` |
+| `public_html/uploads/` | Media, not in this repository |
+
+Beaver Builder and PowerPack come from <https://composer.sonantevocale.nl>, which requires a password. The other packages come from [wp-packages.org](https://wp-packages.org) and Packagist.
+
+## Install locally
+
+Requires PHP 8.5 and Composer. Composer asks for the username and password of the mirror.
+
+```sh
+composer install
+cp .env.example .env
+```
+
+## Deployments
+
+| Environment | When |
+|---|---|
+| Acceptance, <https://acceptatie.sonantevocale.nl> | Run the workflow *CI/CD* by hand, or add the label `deploy_acceptance` to a pull request |
+| Production, <https://www.sonantevocale.nl> | Push to `main`, only if the repository variable `PRODUCTION_DEPLOY_ENABLED` is `true` |
+
+Every deployment to acceptance **replaces its database and uploads** with a copy of production. `bin/copy-production-to-acceptance.sh` does this and converts the URLs with WP-CLI, which the hosting provider has installed. Do not use a plain text replace: it breaks Beaver Builder pages.
+
+The same deployment places the database logins in `~/.my.cnf` at the hosting provider. They also work in an SSH session, for example `mysql --defaults-group-suffix=acceptance`.
+
+Acceptance can send real mail, for example from the contact forms.
+
+### One-time setup
+
+1. At the hosting provider: create the subdomain `acceptatie.sonantevocale.nl` with a TLS certificate and PHP 8.5, and an empty database for acceptance.
+2. Add the database logins to `sonantevocale-website-secrets`. Its README describes the files.
+3. Create a key pair for deployments. Add the public key at the hosting provider and store the private key in the secrets repository as `.ssh/deploy.key`.
+4. Create a second key pair to read the secrets repository. Add the public key there as a read-only *deploy key*.
+5. In this repository, add these secrets:
+
+   | Secret | Where | Value |
+   |---|---|---|
+   | `COMPOSER_MIRROR_PASSWORD` | Actions **and** Dependabot | Password of user `ci` on the mirror |
+   | `READ_SECRETS_REPO_KEY` | Actions **and** Dependabot | Private key of step 4 |

@@ -1,0 +1,24 @@
+# Uploads moved from /wp-content/uploads to /uploads. Keep links from search engines and other sites working.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^wp-content/uploads/(.*)$ /uploads/$1 [R=301,L]
+</IfModule>
+
+# No PHP in uploads.
+<IfModule mod_rewrite.c>
+RewriteRule ^uploads/.*\.(php\d*|phtml|phar)$ - [F,NC,L]
+</IfModule>
+
+# BEGIN WordPress
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>
+
+# END WordPress

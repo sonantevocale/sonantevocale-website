@@ -1,0 +1,169 @@
+# Translation of Plugins - Advanced Sidebar Menu - Stable (latest release) in Dutch
+# This file is distributed under the same license as the Plugins - Advanced Sidebar Menu - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-10-05 12:38:20+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.0-alpha.11\n"
+"Language: nl\n"
+"Project-Id-Version: Plugins - Advanced Sidebar Menu - Stable (latest release)\n"
+
+#: src/Blocks/Categories.php:66 src/Blocks/Pages.php:59
+msgid "sidebar"
+msgstr "zijbalk"
+
+#: resources/blocks/category/block.json resources/blocks/pages/block.json
+msgctxt "block keyword"
+msgid "sidebar"
+msgstr "zijbalk"
+
+#: resources/blocks/category/block.json resources/blocks/pages/block.json
+msgctxt "block keyword"
+msgid "menu"
+msgstr "menu"
+
+#: resources/blocks/category/block.json
+msgctxt "block keyword"
+msgid "categories"
+msgstr "categorieën"
+
+#. translators: {select html input}, {Selected post type plural label}
+#. translators: {select HTML input}, {post type plural label}
+#: src/Widget/Category.php:191 src/Widget/Page.php:200
+#: js/dist/advanced-sidebar-menu-block-editor.js:461
+msgid "Display %1$s levels of child %2$s"
+msgstr "Toon %1$s niveaus van sub %2$s"
+
+#. translators: Selected taxonomy single label
+#: src/Widget/Category.php:144
+msgid "Display the highest level parent %s"
+msgstr "Toon hoogste niveau van hoofd %s"
+
+#. translators: Selected taxonomy plural label
+#: src/Widget/Category.php:221
+#: js/dist/advanced-sidebar-menu-block-editor.js:943
+msgid "Display %s on single posts"
+msgstr "Toon %s op enkele berichten"
+
+#. translators: Selected taxonomy single label
+#: src/Widget/Category.php:231
+#: js/dist/advanced-sidebar-menu-block-editor.js:952
+msgid "Display each single post's %s"
+msgstr "Toon elk enkel bericht %s"
+
+#: src/Widget/Category.php:176 src/Widget/Page.php:186
+#: js/dist/advanced-sidebar-menu-block-editor.js:468
+msgid "- All -"
+msgstr "- Alle -"
+
+#: src/Notice.php:192
+msgid "Accordion menus."
+msgstr "Accordeonmenu's."
+
+#: src/Notice.php:195
+msgid "Priority support with access to members only support area."
+msgstr "Prioritaire ondersteuning met toegang tot alleen het ondersteuningsgebied voor leden."
+
+#: src/Notice.php:121 js/dist/advanced-sidebar-menu-block-editor.js:611
+msgid "Upgrade"
+msgstr "Upgrade"
+
+#: src/Notice.php:129
+msgid "Preview"
+msgstr "Voorbeeld"
+
+#: src/Notice.php:191
+msgid "Styling options including borders, bullets, colors, backgrounds, font size and weight."
+msgstr "Styling opties inclusief randen, opsommingstekens, kleuren, achtergronden, lettertype grootte en gewicht."
+
+#. translators: Link to PRO plugin {%1$s}[<a
+#. href="https://onpointplugins.com/product/advanced-sidebar-menu-pro/">]{%2$s}[</a>]
+#: src/Notice.php:69
+msgctxt "{<a>}{</a>}"
+msgid "Advanced Sidebar Menu requires %1$sAdvanced Sidebar Menu PRO%2$s version %3$s+. Please update or deactivate the PRO version."
+msgstr "Advanced Sidebar Menu vereist %1$sAdvanced Sidebar Menu PRO%2$s versie %3$s +. Update of deactiveer de PRO versie."
+
+#: src/Core.php:64
+msgid "widget documentation"
+msgstr "widget documentatie"
+
+#. Plugin URI of the plugin
+msgid "https://onpointplugins.com/advanced-sidebar-menu/"
+msgstr "https://onpointplugins.com/advanced-sidebar-menu/"
+
+#. Author of the plugin
+msgid "OnPoint Plugins"
+msgstr "OnPoint Plugins"
+
+#. Author URI of the plugin
+msgid "https://onpointplugins.com"
+msgstr "https://onpointplugins.com"
+
+#: src/Notice.php:193
+msgid "Support for custom navigation menus from Appearance -> Menus."
+msgstr "Ondersteuning voor aangepaste navigatiemenu's via Weergave -> Menu's."
+
+#. translators: Selected post type single label
+#. translators: Selected taxonomy single label
+#: src/Widget/Page.php:144 js/dist/advanced-sidebar-menu-block-editor.js:409
+msgid "Display highest level parent %s"
+msgstr "Toon hoogste niveau van hoofd %s"
+
+#: src/Widget/Category.php:122
+msgid "In a new widget"
+msgstr "In een nieuwe widget"
+
+#: src/Widget/Category.php:123
+msgid "In another list in the same widget"
+msgstr "In een andere lijst in dezelfde widget"
+
+#. translators: Selected taxonomy single label
+#. translators: Selected post type single label
+#: src/Widget/Category.php:153 src/Widget/Page.php:155
+#: js/dist/advanced-sidebar-menu-block-editor.js:411
+msgid "Display menu when there is only the parent %s"
+msgstr "Toon het menu als er alleen het hoofd %s is"
+
+#. Description of the plugin
+msgid "Creates dynamic menus based on parent/child relationship of your pages or categories."
+msgstr "Creëert dynamische menu's op basis van de hoofd/sub relatie van je pagina's of categorieën."
+
+#: src/Widget/Page.php:226 js/dist/advanced-sidebar-menu-block-editor.js:1235
+msgid "Order by"
+msgstr "Sorteer op"
+
+#: src/Widget/Page.php:48
+msgid "Creates a menu of all the pages using the parent/child relationship"
+msgstr "Maakt een menu van alle pagina's met behulp van de sub/hoofd relatie"
+
+#. Plugin Name of the plugin
+msgid "Advanced Sidebar Menu"
+msgstr "Advanced Sidebar Menu"
+
+#. translators: Selected taxonomy plural label
+#. translators: Selected post type plural label
+#: src/Widget/Category.php:277 src/Widget/Page.php:260
+#: js/dist/advanced-sidebar-menu-block-editor.js:530
+msgid "%s to exclude (ids, comma separated)"
+msgstr "%s uit te sluiten (id's, gescheiden door komma's)"
+
+#. translators: Selected taxonomy plural label
+#. translators: Selected post type plural label
+#: src/Widget/Category.php:162 src/Widget/Page.php:165
+#: js/dist/advanced-sidebar-menu-block-editor.js:413
+msgid "Always display child %s"
+msgstr "Toon altijd sub %s"
+
+#: src/Widget/Category.php:309 src/Widget/Page.php:121 src/Widget/Page.php:291
+#: js/dist/advanced-sidebar-menu-block-editor.js:926
+#: js/dist/advanced-sidebar-menu-block-editor.js:1214
+msgid "Title"
+msgstr "Titel"
+
+#: src/Blocks/Categories.php:25 src/Blocks/Pages.php:25
+#: src/Widget/Category.php:52
+msgid "Creates a menu of all the categories using the parent/child relationship"
+msgstr "Maakt een menu van alle categorieën met behulp van de sub/hoofd relatie"

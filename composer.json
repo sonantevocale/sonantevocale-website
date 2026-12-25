@@ -1,0 +1,69 @@
+{
+  "$schema": "https://getcomposer.org/schema.json",
+  "name": "sonantevocale/sonantevocale-website",
+  "description": "The website of Sonante Vocale",
+  "license": "proprietary",
+  "repositories": [
+    {
+      "name": "composer-mirror",
+      "type": "composer",
+      "url": "https://composer.sonantevocale.nl",
+      "only": ["beaver-builder/*", "ideabox/*"]
+    },
+    {
+      "name": "wp-packages",
+      "type": "composer",
+      "url": "https://repo.wp-packages.org",
+      "only": ["wp-plugin/*", "wp-theme/*"]
+    },
+    {
+      "name": "wp-languages",
+      "type": "composer",
+      "url": "https://wp-languages.github.io",
+      "only": ["koodimonni-language/*", "koodimonni-plugin-language/*", "koodimonni-theme-language/*"]
+    }
+  ],
+  "require": {
+    "php": "8.5.*",
+    "beaver-builder/bb-plugin-pro": "2.10.1.6",
+    "beaver-builder/bb-theme": "1.7.18",
+    "beaver-builder/bb-theme-builder": "1.5.2.4",
+    "composer/installers": "2.4.0",
+    "ideabox/bbpowerpack": "2.40.1.3",
+    "koodimonni-language/core-nl_nl": "7.2",
+    "koodimonni-plugin-language/classic-editor-nl_nl": "1.6.7",
+    "oscarotero/env": "2.1.1",
+    "roots/wordpress": "7.2",
+    "roots/wp-config": "1.0.0",
+    "vlucas/phpdotenv": "5.8.1",
+    "wp-plugin/advanced-sidebar-menu": "9.8.3",
+    "wp-plugin/better-search-replace": "1.4.10",
+    "wp-plugin/classic-editor": "1.6.7",
+    "wp-plugin/contact-form-7": "6.1.5",
+    "wp-plugin/disable-gutenberg": "3.3.1",
+    "wp-plugin/popup-maker": "1.22.0",
+    "wp-plugin/wp-seopress": "9.7.4"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "preferred-install": "dist",
+    "sort-packages": true,
+    "allow-plugins": {
+      "composer/installers": true,
+      "roots/wordpress-core-installer": true,
+      "koodimonni/composer-dropin-installer": true
+    }
+  },
+  "extra": {
+    "installer-paths": {
+      "public_html/plugins/{$name}/": ["type:wordpress-plugin"],
+      "public_html/themes/{$name}/": ["type:wordpress-theme"]
+    },
+    "dropin-paths": {
+      "public_html/languages/": ["vendor:koodimonni-language"],
+      "public_html/languages/plugins/": ["vendor:koodimonni-plugin-language"],
+      "public_html/languages/themes/": ["vendor:koodimonni-theme-language"]
+    },
+    "wordpress-install-dir": "public_html/core"
+  }
+}

@@ -42,7 +42,7 @@
     "wp-plugin/contact-form-7": "6.1.5",
     "wp-plugin/disable-gutenberg": "3.3.1",
     "wp-plugin/popup-maker": "1.22.0",
-    "wp-plugin/wp-seopress": "9.7.4"
+    "wp-plugin/wp-seopress": "10.5.2"
   },
   "config": {
     "optimize-autoloader": true,

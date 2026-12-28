@@ -35,6 +35,12 @@ The same deployment places the database logins in `~/.my.cnf` at the hosting pro
 
 Acceptance can send real mail, for example from the contact forms.
 
+### Automatic updates
+
+Dependabot opens a pull request for every update. Patch updates of Composer packages, such as 1.2.3 to 1.2.4, are merged and deployed to production without review. Merge the other updates by hand, also when they fix a security problem.
+
+Every deployment ends with `bin/check-website.sh`, which checks the pages, styles and scripts of the website. If a deployment to production fails, the workflow creates an issue. It does not restore the previous version: revert the merge to do that.
+
 ### One-time setup
 
 1. At the hosting provider: create the subdomain `acceptatie.sonantevocale.nl` with a TLS certificate and PHP 8.5, and an empty database for acceptance.
@@ -47,3 +53,8 @@ Acceptance can send real mail, for example from the contact forms.
    |---|---|---|
    | `COMPOSER_MIRROR_PASSWORD` | Actions **and** Dependabot | Password of user `ci` on the mirror |
    | `READ_SECRETS_REPO_KEY` | Actions **and** Dependabot | Private key of step 4 |
+   | `AUTOMERGE_APP_PRIVATE_KEY` | Dependabot | Private key of step 6 |
+
+6. Create a GitHub App with read and write permission for *Contents* and *Pull requests*, and without a webhook. Install it on this repository only. Add its client ID as the Actions variable `AUTOMERGE_APP_CLIENT_ID`.
+7. In the repository settings, turn on *Allow auto-merge*. Add a ruleset for `main` that requires the status check `continuous-integration`. Without it, updates are merged before they are checked.
+8. *Watch* the issues of this repository to get a mail when a deployment to production fails.

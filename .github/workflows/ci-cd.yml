@@ -44,6 +44,7 @@ jobs:
       - name: Check own code
         run: |
           find config public_html -name '*.php' -print0 | xargs -0 -n1 php -l
+          bash -n bin/check-website.sh
           bash -n bin/copy-production-to-acceptance.sh
 
       - name: Build
@@ -109,3 +110,22 @@ jobs:
         run: |
           rsync --checksum --perms --chmod=F600 ./secrets/.my.cnf hostingprovider:~/
           ssh hostingprovider "bash -s -- $PRODUCTION_WEBROOT $WEBROOT" < bin/copy-production-to-acceptance.sh
+
+      - name: Check website
+        run: bash bin/check-website.sh "$URL"
+
+  # GitHub mails a failure only to who started the workflow, which is nobody after an automatic merge.
+  report-failure:
+    needs: [continuous-integration, continuous-deployment]
+    if: failure() && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Create issue
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+          --title "Deployment to production failed" \
+          --body "Commit $GITHUB_SHA: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+        env:
+          GH_TOKEN: ${{ github.token }}

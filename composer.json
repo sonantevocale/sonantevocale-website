@@ -15,34 +15,27 @@
       "type": "composer",
       "url": "https://repo.wp-packages.org",
       "only": ["wp-plugin/*", "wp-theme/*"]
-    },
-    {
-      "name": "wp-languages",
-      "type": "composer",
-      "url": "https://wp-languages.github.io",
-      "only": ["koodimonni-language/*", "koodimonni-plugin-language/*", "koodimonni-theme-language/*"]
     }
   ],
   "require": {
     "php": "8.5.*",
-    "beaver-builder/bb-plugin-pro": "2.10.1.6",
-    "beaver-builder/bb-theme": "1.7.18",
-    "beaver-builder/bb-theme-builder": "1.5.2.4",
+    "beaver-builder/bb-plugin-pro": "2.12.0.2",
+    "beaver-builder/bb-theme": "1.7.20",
+    "beaver-builder/bb-theme-builder": "1.6.1.1",
     "composer/installers": "2.4.0",
-    "ideabox/bbpowerpack": "2.40.1.3",
-    "koodimonni-language/core-nl_nl": "7.2",
-    "koodimonni-plugin-language/classic-editor-nl_nl": "1.6.7",
+    "ideabox/bbpowerpack": "2.44.1",
+    "inpsyde/wp-translation-downloader": "2.6",
     "oscarotero/env": "2.1.1",
     "roots/wordpress": "7.2",
     "roots/wp-config": "1.0.0",
     "vlucas/phpdotenv": "5.8.1",
-    "wp-plugin/advanced-sidebar-menu": "9.8.3",
-    "wp-plugin/better-search-replace": "1.4.10",
-    "wp-plugin/classic-editor": "1.6.7",
-    "wp-plugin/contact-form-7": "6.1.5",
-    "wp-plugin/disable-gutenberg": "3.3.1",
-    "wp-plugin/popup-maker": "1.22.0",
-    "wp-plugin/wp-seopress": "9.7.4"
+    "wp-plugin/advanced-sidebar-menu": "9.9.0",
+    "wp-plugin/better-search-replace": "1.4.11",
+    "wp-plugin/classic-editor": "1.7.0",
+    "wp-plugin/contact-form-7": "6.2.7",
+    "wp-plugin/disable-gutenberg": "3.4",
+    "wp-plugin/popup-maker": "1.25.1",
+    "wp-plugin/wp-seopress": "10.5.2"
   },
   "config": {
     "optimize-autoloader": true,
@@ -51,7 +44,7 @@
     "allow-plugins": {
       "composer/installers": true,
       "roots/wordpress-core-installer": true,
-      "koodimonni/composer-dropin-installer": true
+      "inpsyde/wp-translation-downloader": true
     }
   },
   "extra": {
@@ -59,11 +52,17 @@
       "public_html/plugins/{$name}/": ["type:wordpress-plugin"],
       "public_html/themes/{$name}/": ["type:wordpress-theme"]
     },
-    "dropin-paths": {
-      "public_html/languages/": ["vendor:koodimonni-language"],
-      "public_html/languages/plugins/": ["vendor:koodimonni-plugin-language"],
-      "public_html/languages/themes/": ["vendor:koodimonni-theme-language"]
-    },
-    "wordpress-install-dir": "public_html/core"
+    "wordpress-install-dir": "public_html/core",
+    "wp-translation-downloader": {
+      "languages": ["nl_NL"],
+      "languageRootDir": "public_html/languages",
+      "excludes": ["ideabox/*"],
+      "api": {
+        "names": {
+          "beaver-builder/bb-plugin-pro": "https://translate.wpbeaverbuilder.com/wp-json/bb-translations/v1/translations?slug=bb-plugin&version=%packageVersion%",
+          "beaver-builder/*": "https://translate.wpbeaverbuilder.com/wp-json/bb-translations/v1/translations?slug=%projectName%&version=%packageVersion%"
+        }
+      }
+    }
   }
 }

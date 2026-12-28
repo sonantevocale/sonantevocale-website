@@ -4,9 +4,8 @@
 /public_html/plugins/*
 /public_html/themes/*
 !/public_html/themes/bb-theme-child
-/public_html/languages/*
-!/public_html/languages/plugins
-/public_html/languages/plugins/classic-editor-*
+/public_html/languages
+/wp-translation-downloader.lock
 
 # Created by WordPress
 /public_html/uploads

@@ -4,15 +4,15 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e7ae0527e64513f48263c604d767bff0",
+    "content-hash": "31e116a7548dea018070fa230ac5ddf9",
     "packages": [
         {
             "name": "beaver-builder/bb-plugin-pro",
-            "version": "2.10.1.6",
+            "version": "2.12.0.2",
             "dist": {
                 "type": "zip",
-                "url": "https://composer.sonantevocale.nl/zips/bb-plugin-2.10.1.6.zip",
-                "shasum": "5e2eeadf4c98d60a29f2c62f42d73b9e1b41f6bb"
+                "url": "https://composer.sonantevocale.nl/zips/bb-plugin-2.12.0.2.zip",
+                "shasum": "962364eeb65f1db5aadd318c37aa5ca08e7b6eaa"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -21,15 +21,15 @@
             "extra": {
                 "installer-name": "bb-plugin"
             },
-            "time": "2026-12-24T14:55:54+00:00"
+            "time": "2026-12-16T16:27:14+01:00"
         },
         {
             "name": "beaver-builder/bb-theme",
-            "version": "1.7.18",
+            "version": "1.7.20",
             "dist": {
                 "type": "zip",
-                "url": "https://composer.sonantevocale.nl/zips/bb-theme-1.7.18.zip",
-                "shasum": "31e610b50e32dd086951e94b4bde19f329edc913"
+                "url": "https://composer.sonantevocale.nl/zips/bb-theme-1.7.20.zip",
+                "shasum": "24bccb03c1f7839d1ff01c8f3ce61cad9c8eb606"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -38,15 +38,15 @@
             "extra": {
                 "installer-name": "bb-theme"
             },
-            "time": "2026-12-24T14:55:54+00:00"
+            "time": "2026-08-19T15:44:00+02:00"
         },
         {
             "name": "beaver-builder/bb-theme-builder",
-            "version": "1.5.2.4",
+            "version": "1.6.1.1",
             "dist": {
                 "type": "zip",
-                "url": "https://composer.sonantevocale.nl/zips/bb-theme-builder-1.5.2.4.zip",
-                "shasum": "598c6d64231aac7909b2ea438b2b1b9e989e0b84"
+                "url": "https://composer.sonantevocale.nl/zips/bb-theme-builder-1.6.1.1.zip",
+                "shasum": "af863e77f9ac8e0a19b5cd33cb944992048bb65b"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -55,7 +55,7 @@
             "extra": {
                 "installer-name": "bb-theme-builder"
             },
-            "time": "2026-12-24T14:55:54+00:00"
+            "time": "2026-11-17T15:44:06+01:00"
         },
         {
             "name": "composer/installers",
@@ -264,11 +264,11 @@
         },
         {
             "name": "ideabox/bbpowerpack",
-            "version": "2.40.1.3",
+            "version": "2.44.1",
             "dist": {
                 "type": "zip",
-                "url": "https://composer.sonantevocale.nl/zips/bbpowerpack-2.40.1.3.zip",
-                "shasum": "3b2a7d82a31c8912428b866aac2fee30024bd5a6"
+                "url": "https://composer.sonantevocale.nl/zips/bbpowerpack-2.44.1.zip",
+                "shasum": "ed892639d27e663a9f1ec5fc58e42a515318a747"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -277,94 +277,70 @@
             "extra": {
                 "installer-name": "bbpowerpack"
             },
-            "time": "2026-12-24T15:03:41+00:00"
+            "time": "2026-11-12T23:28:34+01:00"
         },
         {
-            "name": "koodimonni-language/core-nl_nl",
-            "version": "7.2",
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/translation/core/7.2/nl_NL.zip"
-            },
-            "require": {
-                "koodimonni/composer-dropin-installer": ">=0.2.3"
-            },
-            "type": "wordpress-language",
-            "description": "WordPress core translations for Dutch - nl_nl",
-            "keywords": [
-                "Translation",
-                "WordPress",
-                "core",
-                "nl_nl"
-            ]
-        },
-        {
-            "name": "koodimonni-plugin-language/classic-editor-nl_nl",
-            "version": "1.6.7",
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/translation/plugin/classic-editor/1.6.7/nl_NL.zip"
-            },
-            "require": {
-                "koodimonni/composer-dropin-installer": ">=0.2.3"
-            },
-            "type": "wordpress-language",
-            "description": "WordPress classic-editor translations for Dutch - nl_nl",
-            "keywords": [
-                "Translation",
-                "WordPress",
-                "classic-editor",
-                "nl_nl"
-            ]
-        },
-        {
-            "name": "koodimonni/composer-dropin-installer",
-            "version": "1.4",
+            "name": "inpsyde/wp-translation-downloader",
+            "version": "2.6",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Koodimonni/Composer-Dropin-Installer.git",
-                "reference": "9596ef8f50cbba2cdc707ca3b1f5e4a0e9fa7e7e"
+                "url": "https://github.com/inpsyde/wp-translation-downloader.git",
+                "reference": "60c4a8092d5e0feca2bd8b62c645257fc3bff12e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Koodimonni/Composer-Dropin-Installer/zipball/9596ef8f50cbba2cdc707ca3b1f5e4a0e9fa7e7e",
-                "reference": "9596ef8f50cbba2cdc707ca3b1f5e4a0e9fa7e7e",
+                "url": "https://api.github.com/repos/inpsyde/wp-translation-downloader/zipball/60c4a8092d5e0feca2bd8b62c645257fc3bff12e",
+                "reference": "60c4a8092d5e0feca2bd8b62c645257fc3bff12e",
                 "shasum": ""
             },
             "require": {
-                "composer-plugin-api": "^1.0 | ^2.0",
-                "php": ">=5.3.2"
+                "composer-plugin-api": "^2.0",
+                "composer/installers": "^1.0 || ^2.0",
+                "ext-json": "*",
+                "php": ">=7.2"
             },
             "require-dev": {
-                "phpunit/phpunit": "^5.7"
+                "behat/behat": "^v3.10.0",
+                "brain/monkey": "^2.6.1",
+                "composer/composer": "^2.3.7",
+                "inpsyde/php-coding-standards": "^1.0.0",
+                "mikey179/vfsstream": "^v1.6.10",
+                "ondram/ci-detector": "^4.1.0",
+                "phpunit/phpunit": "^9.6.0",
+                "vimeo/psalm": "^4.23.0"
             },
             "type": "composer-plugin",
             "extra": {
-                "class": "Koodimonni\\Composer\\Dropin"
+                "class": "Inpsyde\\WpTranslationDownloader\\Plugin"
             },
             "autoload": {
                 "psr-4": {
-                    "Koodimonni\\Composer\\": "src/"
+                    "Inpsyde\\WpTranslationDownloader\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
-                "WTFPL"
+                "MIT"
             ],
             "authors": [
                 {
-                    "name": "Onni Hakala",
-                    "email": "onni@keksi.io",
-                    "role": "Developer"
+                    "name": "Syde GmbH",
+                    "email": "hello@syde.com",
+                    "homepage": "https://syde.com/",
+                    "role": "Company"
+                },
+                {
+                    "name": "Christian Leucht",
+                    "email": "c.leucht@inpsyde.com"
                 }
             ],
-            "description": "Install packages or a few files from packages into custom paths without overwriting existing stuff.",
+            "description": "Composer plugin to download translations from wordpress.org API.",
             "support": {
-                "issues": "https://github.com/Koodimonni/Composer-Dropin-Installer/issues",
-                "source": "https://github.com/Koodimonni/Composer-Dropin-Installer/tree/1.4"
+                "issues": "https://github.com/inpsyde/wp-translation-downloader/issues",
+                "source": "https://github.com/inpsyde/wp-translation-downloader/tree/2.6"
             },
-            "time": "2022-02-02T11:42:57+00:00",
-            "published-time": "2022-02-10T19:25:48+00:00"
+            "time": "2025-05-28T12:02:26+00:00",
+            "published-time": "2025-05-28T12:03:22+00:00"
         },
         {
             "name": "oscarotero/env",
@@ -1071,15 +1047,15 @@
         },
         {
             "name": "wp-plugin/advanced-sidebar-menu",
-            "version": "9.8.3",
+            "version": "9.9.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/advanced-sidebar-menu/",
-                "reference": "tags/9.8.3"
+                "reference": "tags/9.9.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/advanced-sidebar-menu.9.8.3.zip"
+                "url": "https://downloads.wordpress.org/plugin/advanced-sidebar-menu.9.9.0.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1098,20 +1074,20 @@
                 "issues": "https://wordpress.org/support/plugin/advanced-sidebar-menu",
                 "source": "https://plugins.svn.wordpress.org/advanced-sidebar-menu"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-11-16T19:27:30+00:00",
+            "published-time": "2026-11-16T19:27:30+00:00"
         },
         {
             "name": "wp-plugin/better-search-replace",
-            "version": "1.4.10",
+            "version": "1.4.11",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/better-search-replace/",
-                "reference": "tags/1.4.10"
+                "reference": "tags/1.4.11"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/better-search-replace.1.4.10.zip"
+                "url": "https://downloads.wordpress.org/plugin/better-search-replace.1.4.11.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1135,15 +1111,15 @@
         },
         {
             "name": "wp-plugin/classic-editor",
-            "version": "1.6.7",
+            "version": "1.7.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/classic-editor/",
-                "reference": "tags/1.6.7"
+                "reference": "tags/1.7.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/classic-editor.1.6.7.zip"
+                "url": "https://downloads.wordpress.org/plugin/classic-editor.1.7.0.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1167,15 +1143,15 @@
         },
         {
             "name": "wp-plugin/contact-form-7",
-            "version": "6.1.5",
+            "version": "6.2.7",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/contact-form-7/",
-                "reference": "tags/6.1.5"
+                "reference": "tags/6.2.7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/contact-form-7.6.1.5.zip"
+                "url": "https://downloads.wordpress.org/plugin/contact-form-7.6.2.7.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1194,20 +1170,20 @@
                 "issues": "https://wordpress.org/support/plugin/contact-form-7",
                 "source": "https://plugins.svn.wordpress.org/contact-form-7"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-12-27T07:40:33+00:00",
+            "published-time": "2026-12-27T07:40:33+00:00"
         },
         {
             "name": "wp-plugin/disable-gutenberg",
-            "version": "3.3.1",
+            "version": "3.4",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/disable-gutenberg/",
-                "reference": "tags/3.3.1"
+                "reference": "tags/3.4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/disable-gutenberg.3.3.1.zip"
+                "url": "https://downloads.wordpress.org/plugin/disable-gutenberg.3.4.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1226,20 +1202,20 @@
                 "issues": "https://wordpress.org/support/plugin/disable-gutenberg",
                 "source": "https://plugins.svn.wordpress.org/disable-gutenberg"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-11-06T19:42:27+00:00",
+            "published-time": "2026-11-06T19:42:27+00:00"
         },
         {
             "name": "wp-plugin/popup-maker",
-            "version": "1.22.0",
+            "version": "1.25.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/popup-maker/",
-                "reference": "tags/1.22.0"
+                "reference": "tags/1.25.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/popup-maker.1.22.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/popup-maker.1.25.1.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1258,20 +1234,20 @@
                 "issues": "https://wordpress.org/support/plugin/popup-maker",
                 "source": "https://plugins.svn.wordpress.org/popup-maker"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-12-26T20:05:37+00:00",
+            "published-time": "2026-12-26T20:05:37+00:00"
         },
         {
             "name": "wp-plugin/wp-seopress",
-            "version": "9.7.4",
+            "version": "10.5.2",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-seopress/",
-                "reference": "tags/9.7.4"
+                "reference": "tags/10.5.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-seopress.9.7.4.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-seopress.10.5.2.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1290,8 +1266,8 @@
                 "issues": "https://wordpress.org/support/plugin/wp-seopress",
                 "source": "https://plugins.svn.wordpress.org/wp-seopress"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-12-18T15:25:35+00:00",
+            "published-time": "2026-12-18T15:25:35+00:00"
         }
     ],
     "packages-dev": [],

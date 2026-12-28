@@ -26,7 +26,7 @@
   "require": {
     "php": "8.5.*",
     "beaver-builder/bb-plugin-pro": "2.10.1.6",
-    "beaver-builder/bb-theme": "1.7.18",
+    "beaver-builder/bb-theme": "1.7.20",
     "beaver-builder/bb-theme-builder": "1.5.2.4",
     "composer/installers": "2.4.0",
     "ideabox/bbpowerpack": "2.40.1.3",

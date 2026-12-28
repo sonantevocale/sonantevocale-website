@@ -14,6 +14,7 @@ updates:
       - composer-mirror
     schedule:
       interval: "daily"
+    open-pull-requests-limit: 20
     allow:
       - dependency-type: "all"
     commit-message:
@@ -25,9 +26,10 @@ updates:
         patterns:
           - "roots/wordpress"
           - "koodimonni-language/core-nl_nl"
-      beaver-builder:
+      classic-editor:
         patterns:
-          - "beaver-builder/*"
+          - "wp-plugin/classic-editor"
+          - "koodimonni-plugin-language/classic-editor-nl_nl"
       symfony-polyfill:
         patterns:
           - "symfony/polyfill*"

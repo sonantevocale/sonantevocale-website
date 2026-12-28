@@ -31,24 +31,14 @@ mysqldump --defaults-group-suffix=production --single-transaction --no-tablespac
 echo '== Convert URLs'
 # WP-CLI also corrects the lengths in serialized data. A plain text replace would break Beaver Builder pages.
 # guid is an identifier, not a link, and must never change.
-replace() { wp search-replace "$1" "$2" --all-tables --skip-columns=guid --precise --report-changed-only; }
-replace "$PRODUCTION_URL/wp-content/uploads" "$ACCEPTANCE_URL/uploads"
-replace "$PRODUCTION_URL" "$ACCEPTANCE_URL"
+wp search-replace "$PRODUCTION_URL" "$ACCEPTANCE_URL" --all-tables --skip-columns=guid --precise --report-changed-only
 
 echo '== Adjust settings'
 wp transient delete --all
 wp option update blog_public 0 # keep search engines out
 
 echo '== Copy uploads'
-# Before going live, production still has the default WordPress layout.
-if [ -d "$PRODUCTION_WEBROOT/public_html/uploads" ]; then
-    uploads="$PRODUCTION_WEBROOT/public_html/uploads"
-else
-    uploads="$PRODUCTION_WEBROOT/public_html/wp-content/uploads"
-fi
-[ -d "$uploads" ] || fail "no uploads found in $PRODUCTION_WEBROOT"
-mkdir -p public_html/uploads
-rsync --recursive --times --delete --exclude='/bb-plugin/cache/' --exclude='/bbpowerpack/cache/' "$uploads/" public_html/uploads/
+rsync --recursive --times --delete --exclude='/bb-plugin/cache/' --exclude='/bbpowerpack/cache/' "$PRODUCTION_WEBROOT/public_html/uploads/" public_html/uploads/
 # Generated CSS contains URLs; Beaver Builder rebuilds it on the next visit.
 rm -rf public_html/uploads/bb-plugin/cache public_html/uploads/bbpowerpack/cache
 

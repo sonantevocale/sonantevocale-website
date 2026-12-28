@@ -11,7 +11,7 @@ Sources of <https://www.sonantevocale.nl>. It is a modified version of [roots/be
 | `public_html/plugins/`, `public_html/themes/` | Plugins and themes (Composer), except our own `bb-theme-child` |
 | `public_html/uploads/` | Media, not in this repository |
 
-Beaver Builder and PowerPack come from <https://composer.sonantevocale.nl>, which requires a password. The other packages come from [wp-packages.org](https://wp-packages.org) and Packagist.
+Beaver Builder and PowerPack come from <https://composer.sonantevocale.nl>, which requires a password. The other packages come from [wp-packages.org](https://wp-packages.org) and Packagist. The Dutch translations of WordPress and the plugins are downloaded from WordPress.org during `composer install`.
 
 ## Install locally
 

@@ -22,14 +22,6 @@ updates:
       include: "scope"
     versioning-strategy: increase
     groups:
-      wordpress:
-        patterns:
-          - "roots/wordpress"
-          - "koodimonni-language/core-nl_nl"
-      classic-editor:
-        patterns:
-          - "wp-plugin/classic-editor"
-          - "koodimonni-plugin-language/classic-editor-nl_nl"
       symfony-polyfill:
         patterns:
           - "symfony/polyfill*"

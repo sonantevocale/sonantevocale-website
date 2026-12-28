@@ -56,7 +56,13 @@
     "wp-translation-downloader": {
       "languages": ["nl_NL"],
       "languageRootDir": "public_html/languages",
-      "excludes": ["beaver-builder/*", "ideabox/*"]
+      "excludes": ["ideabox/*"],
+      "api": {
+        "names": {
+          "beaver-builder/bb-plugin-pro": "https://translate.wpbeaverbuilder.com/wp-json/bb-translations/v1/translations?slug=bb-plugin&version=%packageVersion%",
+          "beaver-builder/*": "https://translate.wpbeaverbuilder.com/wp-json/bb-translations/v1/translations?slug=%projectName%&version=%packageVersion%"
+        }
+      }
     }
   }
 }

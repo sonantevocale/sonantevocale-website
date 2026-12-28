@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "78471613125e80940596be4ecd5edc7b",
+    "content-hash": "31e116a7548dea018070fa230ac5ddf9",
     "packages": [
         {
             "name": "beaver-builder/bb-plugin-pro",

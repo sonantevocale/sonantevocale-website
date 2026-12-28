@@ -27,7 +27,7 @@ cp .env.example .env
 | Environment | When |
 |---|---|
 | Acceptance, <https://acceptatie.sonantevocale.nl> | Run the workflow *CI/CD* by hand, or add the label `deploy_acceptance` to a pull request |
-| Production, <https://www.sonantevocale.nl> | Push to `main`, only if the repository variable `PRODUCTION_DEPLOY_ENABLED` is `true` |
+| Production, <https://www.sonantevocale.nl> | Push to `main` |
 
 Every deployment to acceptance **replaces its database and uploads** with a copy of production. `bin/copy-production-to-acceptance.sh` does this and converts the URLs with WP-CLI, which the hosting provider has installed. Do not use a plain text replace: it breaks Beaver Builder pages.
 

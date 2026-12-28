@@ -2,7 +2,7 @@ name: CI/CD
 run-name: CI/CD ${{ github.base_ref || github.ref_name }}
 
 # Acceptance:  run this workflow by hand, or add the label "deploy_acceptance" to a pull request.
-# Production:  push to main, but only when the repository variable PRODUCTION_DEPLOY_ENABLED is "true".
+# Production:  push to main.
 on:
   push:
     branches:

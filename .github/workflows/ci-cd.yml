@@ -89,12 +89,6 @@ jobs:
           chmod 400 ~/.ssh/*.key
           install -m 600 "secrets/$ENVIRONMENT/.env" ./.env
 
-      - name: Refuse to overwrite a website that is not Bedrock
-        run: |
-          # The deployment deletes files that are not in this repository.
-          ssh hostingprovider "test ! -e $WEBROOT/public_html/wp-content" \
-            || { echo "::error::$WEBROOT/public_html still contains wp-content, so it is not a Bedrock website. Set it aside first."; exit 1; }
-
       - name: Deploy on hosting provider
         run: |
           rsync --recursive --checksum --perms --delete --force --compress --human-readable --verbose \

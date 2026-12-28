@@ -55,7 +55,7 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch'
       || (github.event_name == 'pull_request' && contains(github.event.pull_request.labels.*.name, 'deploy_acceptance'))
-      || (github.event_name == 'push' && vars.PRODUCTION_DEPLOY_ENABLED == 'true')
+      || (github.event_name == 'push')
     environment:
       name: *environment
       url: ${{ env.URL }}
